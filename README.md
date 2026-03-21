@@ -2,6 +2,7 @@
 
 GitHub CLI — Manage GitHub issues, PRs, repos, and more from the command line.
 
+Package: `@phantasy/skill-github`
 Type: `skill`
 Workspace: `operations`
 Extension kind: `integration`
@@ -11,7 +12,7 @@ Phase: `source-extracted`
 ## Install
 
 ```bash
-git clone https://github.com/phantasy-bot/skill-github.git skills/github
+phantasy extensions install skill github
 ```
 
 ## Status

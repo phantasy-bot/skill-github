@@ -1,0 +1,34 @@
+{
+  "name": "@phantasy/skill-github",
+  "version": "1.0.0",
+  "private": false,
+  "description": "GitHub CLI — Manage GitHub issues, PRs, repos, and more from the command line.",
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "STATUS.md",
+    "SYNC_MANIFEST.json",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "keywords": [
+    "phantasy",
+    "skill",
+    "github"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phantasy-bot/skill-github"
+  },
+  "homepage": "https://github.com/phantasy-bot/skill-github",
+  "publishConfig": {
+    "access": "public"
+  },
+  "phantasy": {
+    "kind": "skill",
+    "workspace": "operations",
+    "extensionKind": "integration",
+    "skillEntry": "SKILL.md"
+  }
+}

@@ -2,5 +2,6 @@
   "slug": "skill-github",
   "kind": "skill",
   "repoUrl": "https://github.com/phantasy-bot/skill-github",
-  "phase": "source-extracted"
+  "phase": "source-extracted",
+  "packageName": "@phantasy/skill-github"
 }
